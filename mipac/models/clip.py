@@ -61,9 +61,9 @@ class Clip:
         return self.__clip["favorited_count"]
 
     @property
-    def is_favorited(self) -> bool:
-        """Whether the clip is favorited"""
-        return self.__clip["is_favorited"]
+    def is_favorited(self) -> bool | None:
+        """Whether the clip is favorited. None when not signed in"""
+        return self.__clip.get("is_favorited")
 
     @property
     def api(self) -> ClientClipManager:

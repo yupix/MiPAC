@@ -1,4 +1,4 @@
-from typing import TypedDict
+from typing import NotRequired, TypedDict
 
 from mipac.types.user import IPartialUser
 
@@ -12,5 +12,5 @@ class IClip(TypedDict):
     name: str
     description: str | None
     is_public: bool
-    is_favorited: bool
+    is_favorited: NotRequired[bool]
     favorited_count: int
