@@ -15,31 +15,19 @@ git%2Bgithub.com%2Fyupix%2FMiPAC.svg?type=shield"/></a>
 
 MiPA の Core となるライブラリです。
 
-MiPAC は Misskey v11, 12, 13 をサポートしている Api Wrapper です。
-本来気にしないといけないバージョンごとの API の違い等を吸収してくれます。
-
-> 現在大規模な作業を行っています。詳細については[こちら](https://github.com/yupix/MiPAC/issues/94)を御覧ください。
-> GitHub から何らかの理由でインストールする場合は以下のコマンドで `shared` ブランチを使用することをおすすめします。
-> `pip install git+https://github.com/yupix/Mi.py.git@shared`
+MiPAC は [Misskey](https://github.com/misskey-dev/misskey) の非同期 API ラッパーです。
+最新の Misskey の API に追従しています。
 
 ## サポート状況
 
-サポート状況は [こちら](./compiler/datas/support_status.md) からご覧いただけます。もし使いたいエンドポイントがサポートされていない場合は Issue を作成することで優先的にサポートを行える可能性があります。
+サポート状況は [こちら](./compiler/datas/support_status.md) からご覧いただけます。MiPAC が現在対象としている Misskey のバージョンもここに記載しています。もし使いたいエンドポイントがサポートされていない場合は Issue を作成することで優先的にサポートを行える可能性があります。
 
 ## 使い方
 
-MiPAC には PyPi と独自のリポジトリの 2 つがあります、PyPi は比較的安定してからのリリースになりますが、独自のリポジトリはコミットごとにビルドが行われ公開されるようになっています。
-
-お好きなほうをご利用いただけると幸いです。
-
-https://onedev.akarinext.org/yupix/mipac-sync/MiPAC/~packages
+Python 3.12 以降が必要です。
 
 ```
-#安定したビルド(推奨)
 pip install mipac
-
-#最新の成果物
-pip install --extra-index-url https://onedev.akarinext.org/yupix/mipac-sync/MiPAC/~pypi/simple/ mipac
 ```
 
 ```python
@@ -47,13 +35,14 @@ import asyncio
 
 from mipac.client import Client
 
-async def main():
-    client = Client(url, token)
-    api = client.api
-    note = await api.note.action.send('Hello World')
-    print(note.author.name, note.content)
 
-if __name__ == '__main__':
+async def main():
+    async with Client("https://misskey.example", "your token here") as client:
+        note = await client.api.note.action.create(text="Hello World")
+        print(note.user.username, note.text)
+
+
+if __name__ == "__main__":
     asyncio.run(main())
 ```
 
@@ -61,7 +50,7 @@ if __name__ == '__main__':
 
 ### 一部サーバー(インスタンス)のバージョンによっては正常に動作しない可能性があります
 
-MiPAC の特徴として、v11,v12,v13 のバージョンごとに生じる変更点をなるべく気にしなくてよいように作成していますが、現状の最新版である v13 でも v13 の中で削除されたり、増えたりした物があります。結果的に追従しきれていない箇所があることがあります。そのため、そのような物を見つけた場合は、使用しているサーバーのバージョンと使用できないエンドポイント名を Issue に送信してください。
+MiPAC は [サポート状況](./compiler/datas/support_status.md) に記載した Misskey のバージョンの API に追従しています。それより古いバージョンのサーバーやフォークでは正常に動作しない可能性があります。動作しないエンドポイントを見つけた場合は、使用しているサーバーのバージョンとエンドポイント名を Issue に送信してください。
 
 ### モデルを自分でインスタンス化することは想定されていません
 

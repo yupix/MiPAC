@@ -17,33 +17,19 @@ git%2Bgithub.com%2Fyupix%2FMiPAC.svg?type=shield"/></a>
 
 This library is the Core of MiPA.
 
-MiPAC is an Api Wrapper that supports Misskey v11, 12, and 13.
-It absorbs API differences between versions, etc., which you don't have to worry about originally.
-
-> [!IMPORTANT]
-> Extensive work is currently underway. Please see [here](https://github.com/yupix/MiPAC/issues/94) for more information.
-> If you are installing from GitHub for some reason, we recommend using the `shared` branch with the following command.
-> `pip install git+https://github.com/yupix/Mi.py.git@shared`
+MiPAC is an asynchronous API wrapper for [Misskey](https://github.com/misskey-dev/misskey).
+It follows the API of the latest Misskey release.
 
 ## Support Status
 
-Support status can be found [here](. /compiler/datas/support_status.md). If the endpoint you want to use is not supported, you may create an Issue to get priority support.
-
-If you are using a non-official Fork and it is not working properly, please send us a link to your Fork repository and server in an Issue and we may be able to assist you.
+Support status can be found [here](./compiler/datas/support_status.md), which also shows the Misskey version MiPAC currently targets. If the endpoint you want to use is not supported, you may create an Issue to get priority support.
 
 ## Usage
 
-MiPAC has two repositories, PyPi and its own repository, PyPi is released after it is relatively stable, while the own repository is built and released with each commit.
-
-We hope you will use whichever you prefer.
-https://onedev.akarinext.org/yupix/mipac-sync/MiPAC/~packages
+MiPAC requires Python 3.12 or later.
 
 ```
-#stable build(recommended)
 pip install mipac
-
-#latest build
-pip install --extra-index-url https://onedev.akarinext.org/yupix/mipac-sync/MiPAC/~pypi/simple/ mipac
 ```
 
 ```python
@@ -51,21 +37,22 @@ import asyncio
 
 from mipac.client import Client
 
-async def main():
-    client = Client(url, token)
-    api = client.api
-    note = await api.note.action.send('Hello World')
-    print(note.author.name, note.content)
 
-if __name__ == '__main__':
+async def main():
+    async with Client("https://misskey.example", "your token here") as client:
+        note = await client.api.note.action.create(text="Hello World")
+        print(note.user.username, note.text)
+
+
+if __name__ == "__main__":
     asyncio.run(main())
 ```
 
 ### Notes
 
-### Some server (instance) versions may not work properly.
+### Some server (instance) versions may not work properly
 
-One of the features of MiPAC is that it is created so that you do not have to worry about the changes that occur in each version of v11, v12, and v13 as much as possible. However, even in v13, which is the current latest version, some items have been removed or increased within v13. As a result, there may be some parts that have not been fully followed. Therefore, if you find such items, please send an Issue with the version of the server you are using and the name of the endpoint that cannot be used.
+MiPAC follows the API of the Misskey version listed in the [support status](./compiler/datas/support_status.md). Servers running older versions or forks may not work properly. If you find an endpoint that does not work, please send an Issue with the version of the server you are using and the name of the endpoint.
 
 ### It is not expected that you will instantiate the model yourself
 
