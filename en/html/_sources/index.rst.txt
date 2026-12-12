@@ -4,444 +4,12 @@ API Reference
 Misskey Models
 --------------
 
-InviteCode
-~~~~~~~~~~
-
-.. attributetable:: mipac.models.invite.InviteCode
-
-.. autoclass:: mipac.models.invite.InviteCode
-    :members:
-
-
-InviteLimit
-~~~~~~~~~~~
-
-.. attributetable:: mipac.models.invite.InviteLimit
-
-.. autoclass:: mipac.models.invite.InviteLimit
-    :members:
-
-
 SystemWebhook
 ~~~~~~~~~~~~~
 
 .. attributetable:: mipac.models.system_webhook.SystemWebhook
 
 .. autoclass:: mipac.models.system_webhook.SystemWebhook
-    :members:
-
-
-ID
-~~
-
-.. attributetable:: mipac.models.common.ID
-
-.. autoclass:: mipac.models.common.ID
-    :members:
-
-
-GalleryPost
-~~~~~~~~~~~
-
-.. attributetable:: mipac.models.gallery.GalleryPost
-
-.. autoclass:: mipac.models.gallery.GalleryPost
-    :members:
-
-
-Hashtag
-~~~~~~~
-
-.. attributetable:: mipac.models.hashtag.Hashtag
-
-.. autoclass:: mipac.models.hashtag.Hashtag
-    :members:
-
-
-TrendHashtag
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.hashtag.TrendHashtag
-
-.. autoclass:: mipac.models.hashtag.TrendHashtag
-    :members:
-
-
-Blocking
-~~~~~~~~
-
-.. attributetable:: mipac.models.blocking.Blocking
-
-.. autoclass:: mipac.models.blocking.Blocking
-    :members:
-
-
-AdminMeta
-~~~~~~~~~
-
-.. attributetable:: mipac.models.meta.AdminMeta
-
-.. autoclass:: mipac.models.meta.AdminMeta
-    :members:
-
-
-Features
-~~~~~~~~
-
-.. attributetable:: mipac.models.meta.Features
-
-.. autoclass:: mipac.models.meta.Features
-    :members:
-
-
-Meta
-~~~~
-
-.. attributetable:: mipac.models.meta.Meta
-
-.. autoclass:: mipac.models.meta.Meta
-    :members:
-
-
-MetaDetailedOnly
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.meta.MetaDetailedOnly
-
-.. autoclass:: mipac.models.meta.MetaDetailedOnly
-    :members:
-
-
-FollowRequest
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.follow.FollowRequest
-
-.. autoclass:: mipac.models.follow.FollowRequest
-    :members:
-
-
-Announcement
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.announcement.Announcement
-
-.. autoclass:: mipac.models.announcement.Announcement
-    :members:
-
-
-AnnouncementDetailed
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.announcement.AnnouncementDetailed
-
-.. autoclass:: mipac.models.announcement.AnnouncementDetailed
-    :members:
-
-
-UsernameAvailable
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.username.UsernameAvailable
-
-.. autoclass:: mipac.models.username.UsernameAvailable
-    :members:
-
-
-MiPoll
-~~~~~~
-
-.. attributetable:: mipac.models.poll.MiPoll
-
-.. autoclass:: mipac.models.poll.MiPoll
-    :members:
-
-
-Poll
-~~~~
-
-.. attributetable:: mipac.models.poll.Poll
-
-.. autoclass:: mipac.models.poll.Poll
-    :members:
-
-
-PollChoice
-~~~~~~~~~~
-
-.. attributetable:: mipac.models.poll.PollChoice
-
-.. autoclass:: mipac.models.poll.PollChoice
-    :members:
-
-
-Role
-~~~~
-
-.. attributetable:: mipac.models.roles.Role
-
-.. autoclass:: mipac.models.roles.Role
-    :members:
-
-
-RolePolicies
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.roles.RolePolicies
-
-.. autoclass:: mipac.models.roles.RolePolicies
-    :members:
-
-
-ActiveUsersChart
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.chart.ActiveUsersChart
-
-.. autoclass:: mipac.models.chart.ActiveUsersChart
-    :members:
-
-
-DriveChart
-~~~~~~~~~~
-
-.. attributetable:: mipac.models.chart.DriveChart
-
-.. autoclass:: mipac.models.chart.DriveChart
-    :members:
-
-
-DriveLocalChart
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.chart.DriveLocalChart
-
-.. autoclass:: mipac.models.chart.DriveLocalChart
-    :members:
-
-
-DriveRemoteChart
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.chart.DriveRemoteChart
-
-.. autoclass:: mipac.models.chart.DriveRemoteChart
-    :members:
-
-
-Ad
-~~
-
-.. attributetable:: mipac.models.ad.Ad
-
-.. autoclass:: mipac.models.ad.Ad
-    :members:
-
-
-Notification
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.notification.Notification
-
-.. autoclass:: mipac.models.notification.Notification
-    :members:
-
-
-NotificationAchievement
-~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.notification.NotificationAchievement
-
-.. autoclass:: mipac.models.notification.NotificationAchievement
-    :members:
-
-
-NotificationFollow
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.notification.NotificationFollow
-
-.. autoclass:: mipac.models.notification.NotificationFollow
-    :members:
-
-
-NotificationFollowRequest
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.notification.NotificationFollowRequest
-
-.. autoclass:: mipac.models.notification.NotificationFollowRequest
-    :members:
-
-
-NotificationNote
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.notification.NotificationNote
-
-.. autoclass:: mipac.models.notification.NotificationNote
-    :members:
-
-
-NotificationPollEnd
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.notification.NotificationPollEnd
-
-.. autoclass:: mipac.models.notification.NotificationPollEnd
-    :members:
-
-
-NotificationReaction
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.notification.NotificationReaction
-
-.. autoclass:: mipac.models.notification.NotificationReaction
-    :members:
-
-
-Clip
-~~~~
-
-.. attributetable:: mipac.models.clip.Clip
-
-.. autoclass:: mipac.models.clip.Clip
-    :members:
-
-
-Antenna
-~~~~~~~
-
-.. attributetable:: mipac.models.antenna.Antenna
-
-.. autoclass:: mipac.models.antenna.Antenna
-    :members:
-
-
-FederationInstance
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.instance.FederationInstance
-
-.. autoclass:: mipac.models.instance.FederationInstance
-    :members:
-
-
-CustomEmoji
-~~~~~~~~~~~
-
-.. attributetable:: mipac.models.emoji.CustomEmoji
-
-.. autoclass:: mipac.models.emoji.CustomEmoji
-    :members:
-
-
-EmojiDetailed
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.emoji.EmojiDetailed
-
-.. autoclass:: mipac.models.emoji.EmojiDetailed
-    :members:
-
-
-EmojiSimple
-~~~~~~~~~~~
-
-.. attributetable:: mipac.models.emoji.EmojiSimple
-
-.. autoclass:: mipac.models.emoji.EmojiSimple
-    :members:
-
-
-App
-~~~
-
-.. attributetable:: mipac.models.app.App
-
-.. autoclass:: mipac.models.app.App
-    :members:
-
-
-Channel
-~~~~~~~
-
-.. attributetable:: mipac.models.channel.Channel
-
-.. autoclass:: mipac.models.channel.Channel
-    :members:
-
-
-IndexStat
-~~~~~~~~~
-
-.. attributetable:: mipac.models.admin.IndexStat
-
-.. autoclass:: mipac.models.admin.IndexStat
-    :members:
-
-
-ModerationLog
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.admin.ModerationLog
-
-.. autoclass:: mipac.models.admin.ModerationLog
-    :members:
-
-
-ServerInfo
-~~~~~~~~~~
-
-.. attributetable:: mipac.models.admin.ServerInfo
-
-.. autoclass:: mipac.models.admin.ServerInfo
-    :members:
-
-
-ServerInfoCpu
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.admin.ServerInfoCpu
-
-.. autoclass:: mipac.models.admin.ServerInfoCpu
-    :members:
-
-
-ServerInfoFs
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.admin.ServerInfoFs
-
-.. autoclass:: mipac.models.admin.ServerInfoFs
-    :members:
-
-
-ServerInfoMem
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.admin.ServerInfoMem
-
-.. autoclass:: mipac.models.admin.ServerInfoMem
-    :members:
-
-
-ServerInfoNet
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.admin.ServerInfoNet
-
-.. autoclass:: mipac.models.admin.ServerInfoNet
-    :members:
-
-
-UserIP
-~~~~~~
-
-.. attributetable:: mipac.models.admin.UserIP
-
-.. autoclass:: mipac.models.admin.UserIP
     :members:
 
 
@@ -454,111 +22,12 @@ Muting
     :members:
 
 
-Note
-~~~~
+FederationInstance
+~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.models.note.Note
+.. attributetable:: mipac.models.instance.FederationInstance
 
-.. autoclass:: mipac.models.note.Note
-    :members:
-
-
-NoteChannel
-~~~~~~~~~~~
-
-.. attributetable:: mipac.models.note.NoteChannel
-
-.. autoclass:: mipac.models.note.NoteChannel
-    :members:
-
-
-NoteDeleted
-~~~~~~~~~~~
-
-.. attributetable:: mipac.models.note.NoteDeleted
-
-.. autoclass:: mipac.models.note.NoteDeleted
-    :members:
-
-
-NoteReaction
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.note.NoteReaction
-
-.. autoclass:: mipac.models.note.NoteReaction
-    :members:
-
-
-NoteState
-~~~~~~~~~
-
-.. attributetable:: mipac.models.note.NoteState
-
-.. autoclass:: mipac.models.note.NoteState
-    :members:
-
-
-NoteTranslateResult
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.note.NoteTranslateResult
-
-.. autoclass:: mipac.models.note.NoteTranslateResult
-    :members:
-
-
-PartialReaction
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.reaction.PartialReaction
-
-.. autoclass:: mipac.models.reaction.PartialReaction
-    :members:
-
-
-DriveStatus
-~~~~~~~~~~~
-
-.. attributetable:: mipac.models.drive.DriveStatus
-
-.. autoclass:: mipac.models.drive.DriveStatus
-    :members:
-
-
-File
-~~~~
-
-.. attributetable:: mipac.models.drive.File
-
-.. autoclass:: mipac.models.drive.File
-    :members:
-
-
-FileProperties
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.drive.FileProperties
-
-.. autoclass:: mipac.models.drive.FileProperties
-    :members:
-
-
-Folder
-~~~~~~
-
-.. attributetable:: mipac.models.drive.Folder
-
-.. autoclass:: mipac.models.drive.Folder
-    :members:
-
-
-AvatarDecoration
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.avatar_decoration.AvatarDecoration
-
-.. autoclass:: mipac.models.avatar_decoration.AvatarDecoration
+.. autoclass:: mipac.models.instance.FederationInstance
     :members:
 
 
@@ -694,30 +163,534 @@ UserListMembership
     :members:
 
 
-PartialRole
-~~~~~~~~~~~
+App
+~~~
 
-.. attributetable:: mipac.models.lite.role.PartialRole
+.. attributetable:: mipac.models.app.App
 
-.. autoclass:: mipac.models.lite.role.PartialRole
+.. autoclass:: mipac.models.app.App
     :members:
 
 
-MetaAd
+Channel
+~~~~~~~
+
+.. attributetable:: mipac.models.channel.Channel
+
+.. autoclass:: mipac.models.channel.Channel
+    :members:
+
+
+AdminMeta
+~~~~~~~~~
+
+.. attributetable:: mipac.models.meta.AdminMeta
+
+.. autoclass:: mipac.models.meta.AdminMeta
+    :members:
+
+
+Features
+~~~~~~~~
+
+.. attributetable:: mipac.models.meta.Features
+
+.. autoclass:: mipac.models.meta.Features
+    :members:
+
+
+Meta
+~~~~
+
+.. attributetable:: mipac.models.meta.Meta
+
+.. autoclass:: mipac.models.meta.Meta
+    :members:
+
+
+MetaDetailedOnly
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.meta.MetaDetailedOnly
+
+.. autoclass:: mipac.models.meta.MetaDetailedOnly
+    :members:
+
+
+UsernameAvailable
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.username.UsernameAvailable
+
+.. autoclass:: mipac.models.username.UsernameAvailable
+    :members:
+
+
+Notification
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.notification.Notification
+
+.. autoclass:: mipac.models.notification.Notification
+    :members:
+
+
+NotificationAchievement
+~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.notification.NotificationAchievement
+
+.. autoclass:: mipac.models.notification.NotificationAchievement
+    :members:
+
+
+NotificationFollow
+~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.notification.NotificationFollow
+
+.. autoclass:: mipac.models.notification.NotificationFollow
+    :members:
+
+
+NotificationFollowRequest
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.notification.NotificationFollowRequest
+
+.. autoclass:: mipac.models.notification.NotificationFollowRequest
+    :members:
+
+
+NotificationNote
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.notification.NotificationNote
+
+.. autoclass:: mipac.models.notification.NotificationNote
+    :members:
+
+
+NotificationPollEnd
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.notification.NotificationPollEnd
+
+.. autoclass:: mipac.models.notification.NotificationPollEnd
+    :members:
+
+
+NotificationReaction
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.notification.NotificationReaction
+
+.. autoclass:: mipac.models.notification.NotificationReaction
+    :members:
+
+
+PartialReaction
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.reaction.PartialReaction
+
+.. autoclass:: mipac.models.reaction.PartialReaction
+    :members:
+
+
+ActiveUsersChart
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.chart.ActiveUsersChart
+
+.. autoclass:: mipac.models.chart.ActiveUsersChart
+    :members:
+
+
+DriveChart
+~~~~~~~~~~
+
+.. attributetable:: mipac.models.chart.DriveChart
+
+.. autoclass:: mipac.models.chart.DriveChart
+    :members:
+
+
+DriveLocalChart
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.chart.DriveLocalChart
+
+.. autoclass:: mipac.models.chart.DriveLocalChart
+    :members:
+
+
+DriveRemoteChart
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.chart.DriveRemoteChart
+
+.. autoclass:: mipac.models.chart.DriveRemoteChart
+    :members:
+
+
+DriveStatus
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.drive.DriveStatus
+
+.. autoclass:: mipac.models.drive.DriveStatus
+    :members:
+
+
+File
+~~~~
+
+.. attributetable:: mipac.models.drive.File
+
+.. autoclass:: mipac.models.drive.File
+    :members:
+
+
+FileProperties
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.drive.FileProperties
+
+.. autoclass:: mipac.models.drive.FileProperties
+    :members:
+
+
+Folder
 ~~~~~~
 
-.. attributetable:: mipac.models.lite.meta.MetaAd
+.. attributetable:: mipac.models.drive.Folder
 
-.. autoclass:: mipac.models.lite.meta.MetaAd
+.. autoclass:: mipac.models.drive.Folder
     :members:
 
 
-PartialMeta
+GalleryPost
 ~~~~~~~~~~~
 
-.. attributetable:: mipac.models.lite.meta.PartialMeta
+.. attributetable:: mipac.models.gallery.GalleryPost
 
-.. autoclass:: mipac.models.lite.meta.PartialMeta
+.. autoclass:: mipac.models.gallery.GalleryPost
+    :members:
+
+
+InviteCode
+~~~~~~~~~~
+
+.. attributetable:: mipac.models.invite.InviteCode
+
+.. autoclass:: mipac.models.invite.InviteCode
+    :members:
+
+
+InviteLimit
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.invite.InviteLimit
+
+.. autoclass:: mipac.models.invite.InviteLimit
+    :members:
+
+
+Note
+~~~~
+
+.. attributetable:: mipac.models.note.Note
+
+.. autoclass:: mipac.models.note.Note
+    :members:
+
+
+NoteChannel
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.note.NoteChannel
+
+.. autoclass:: mipac.models.note.NoteChannel
+    :members:
+
+
+NoteDeleted
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.note.NoteDeleted
+
+.. autoclass:: mipac.models.note.NoteDeleted
+    :members:
+
+
+NoteReaction
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.note.NoteReaction
+
+.. autoclass:: mipac.models.note.NoteReaction
+    :members:
+
+
+NoteState
+~~~~~~~~~
+
+.. attributetable:: mipac.models.note.NoteState
+
+.. autoclass:: mipac.models.note.NoteState
+    :members:
+
+
+NoteTranslateResult
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.note.NoteTranslateResult
+
+.. autoclass:: mipac.models.note.NoteTranslateResult
+    :members:
+
+
+CustomEmoji
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.emoji.CustomEmoji
+
+.. autoclass:: mipac.models.emoji.CustomEmoji
+    :members:
+
+
+EmojiDetailed
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.emoji.EmojiDetailed
+
+.. autoclass:: mipac.models.emoji.EmojiDetailed
+    :members:
+
+
+EmojiSimple
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.emoji.EmojiSimple
+
+.. autoclass:: mipac.models.emoji.EmojiSimple
+    :members:
+
+
+AvatarDecoration
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.avatar_decoration.AvatarDecoration
+
+.. autoclass:: mipac.models.avatar_decoration.AvatarDecoration
+    :members:
+
+
+Ad
+~~
+
+.. attributetable:: mipac.models.ad.Ad
+
+.. autoclass:: mipac.models.ad.Ad
+    :members:
+
+
+Hashtag
+~~~~~~~
+
+.. attributetable:: mipac.models.hashtag.Hashtag
+
+.. autoclass:: mipac.models.hashtag.Hashtag
+    :members:
+
+
+TrendHashtag
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.hashtag.TrendHashtag
+
+.. autoclass:: mipac.models.hashtag.TrendHashtag
+    :members:
+
+
+ID
+~~
+
+.. attributetable:: mipac.models.common.ID
+
+.. autoclass:: mipac.models.common.ID
+    :members:
+
+
+IndexStat
+~~~~~~~~~
+
+.. attributetable:: mipac.models.admin.IndexStat
+
+.. autoclass:: mipac.models.admin.IndexStat
+    :members:
+
+
+ModerationLog
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.admin.ModerationLog
+
+.. autoclass:: mipac.models.admin.ModerationLog
+    :members:
+
+
+ServerInfo
+~~~~~~~~~~
+
+.. attributetable:: mipac.models.admin.ServerInfo
+
+.. autoclass:: mipac.models.admin.ServerInfo
+    :members:
+
+
+ServerInfoCpu
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.admin.ServerInfoCpu
+
+.. autoclass:: mipac.models.admin.ServerInfoCpu
+    :members:
+
+
+ServerInfoFs
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.admin.ServerInfoFs
+
+.. autoclass:: mipac.models.admin.ServerInfoFs
+    :members:
+
+
+ServerInfoMem
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.admin.ServerInfoMem
+
+.. autoclass:: mipac.models.admin.ServerInfoMem
+    :members:
+
+
+ServerInfoNet
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.admin.ServerInfoNet
+
+.. autoclass:: mipac.models.admin.ServerInfoNet
+    :members:
+
+
+UserIP
+~~~~~~
+
+.. attributetable:: mipac.models.admin.UserIP
+
+.. autoclass:: mipac.models.admin.UserIP
+    :members:
+
+
+Announcement
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.announcement.Announcement
+
+.. autoclass:: mipac.models.announcement.Announcement
+    :members:
+
+
+AnnouncementDetailed
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.announcement.AnnouncementDetailed
+
+.. autoclass:: mipac.models.announcement.AnnouncementDetailed
+    :members:
+
+
+Role
+~~~~
+
+.. attributetable:: mipac.models.roles.Role
+
+.. autoclass:: mipac.models.roles.Role
+    :members:
+
+
+RolePolicies
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.roles.RolePolicies
+
+.. autoclass:: mipac.models.roles.RolePolicies
+    :members:
+
+
+Antenna
+~~~~~~~
+
+.. attributetable:: mipac.models.antenna.Antenna
+
+.. autoclass:: mipac.models.antenna.Antenna
+    :members:
+
+
+FollowRequest
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.follow.FollowRequest
+
+.. autoclass:: mipac.models.follow.FollowRequest
+    :members:
+
+
+MiPoll
+~~~~~~
+
+.. attributetable:: mipac.models.poll.MiPoll
+
+.. autoclass:: mipac.models.poll.MiPoll
+    :members:
+
+
+Poll
+~~~~
+
+.. attributetable:: mipac.models.poll.Poll
+
+.. autoclass:: mipac.models.poll.Poll
+    :members:
+
+
+PollChoice
+~~~~~~~~~~
+
+.. attributetable:: mipac.models.poll.PollChoice
+
+.. autoclass:: mipac.models.poll.PollChoice
+    :members:
+
+
+Blocking
+~~~~~~~~
+
+.. attributetable:: mipac.models.blocking.Blocking
+
+.. autoclass:: mipac.models.blocking.Blocking
+    :members:
+
+
+Clip
+~~~~
+
+.. attributetable:: mipac.models.clip.Clip
+
+.. autoclass:: mipac.models.clip.Clip
     :members:
 
 
@@ -727,15 +700,6 @@ LiteInstance
 .. attributetable:: mipac.models.lite.instance.LiteInstance
 
 .. autoclass:: mipac.models.lite.instance.LiteInstance
-    :members:
-
-
-PartialCustomEmoji
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.models.lite.emoji.PartialCustomEmoji
-
-.. autoclass:: mipac.models.lite.emoji.PartialCustomEmoji
     :members:
 
 
@@ -764,179 +728,44 @@ PartialUser
 
 .. autoclass:: mipac.models.lite.user.PartialUser
     :members:
+
+
+MetaAd
+~~~~~~
+
+.. attributetable:: mipac.models.lite.meta.MetaAd
+
+.. autoclass:: mipac.models.lite.meta.MetaAd
+    :members:
+
+
+PartialMeta
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.lite.meta.PartialMeta
+
+.. autoclass:: mipac.models.lite.meta.PartialMeta
+    :members:
+
+
+PartialCustomEmoji
+~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.models.lite.emoji.PartialCustomEmoji
+
+.. autoclass:: mipac.models.lite.emoji.PartialCustomEmoji
+    :members:
+
+
+PartialRole
+~~~~~~~~~~~
+
+.. attributetable:: mipac.models.lite.role.PartialRole
+
+.. autoclass:: mipac.models.lite.role.PartialRole
+    :members:
 Managers
 --------
-
-ClientInviteManager
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.invite.ClientInviteManager
-
-.. autoclass:: mipac.manager.invite.ClientInviteManager
-    :members:
-
-
-InviteManager
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.invite.InviteManager
-
-.. autoclass:: mipac.manager.invite.InviteManager
-    :members:
-
-
-MyManager
-~~~~~~~~~
-
-.. attributetable:: mipac.manager.my.MyManager
-
-.. autoclass:: mipac.manager.my.MyManager
-    :members:
-
-
-HashtagManager
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.hashtag.HashtagManager
-
-.. autoclass:: mipac.manager.hashtag.HashtagManager
-    :members:
-
-
-RoleManager
-~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.role.RoleManager
-
-.. autoclass:: mipac.manager.role.RoleManager
-    :members:
-
-
-BlockingManager
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.blocking.BlockingManager
-
-.. autoclass:: mipac.manager.blocking.BlockingManager
-    :members:
-
-
-ClientBlockingManager
-~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.blocking.ClientBlockingManager
-
-.. autoclass:: mipac.manager.blocking.ClientBlockingManager
-    :members:
-
-
-ClientFollowManager
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.follow.ClientFollowManager
-
-.. autoclass:: mipac.manager.follow.ClientFollowManager
-    :members:
-
-
-FollowManager
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.follow.FollowManager
-
-.. autoclass:: mipac.manager.follow.FollowManager
-    :members:
-
-
-FollowRequestManager
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.follow.FollowRequestManager
-
-.. autoclass:: mipac.manager.follow.FollowRequestManager
-    :members:
-
-
-UsernameManager
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.username.UsernameManager
-
-.. autoclass:: mipac.manager.username.UsernameManager
-    :members:
-
-
-ClientPollManager
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.poll.ClientPollManager
-
-.. autoclass:: mipac.manager.poll.ClientPollManager
-    :members:
-
-
-PollManager
-~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.poll.PollManager
-
-.. autoclass:: mipac.manager.poll.PollManager
-    :members:
-
-
-ChartManager
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.chart.ChartManager
-
-.. autoclass:: mipac.manager.chart.ChartManager
-    :members:
-
-
-FederationManager
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.federation.FederationManager
-
-.. autoclass:: mipac.manager.federation.FederationManager
-    :members:
-
-
-ClientClipManager
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.clip.ClientClipManager
-
-.. autoclass:: mipac.manager.clip.ClientClipManager
-    :members:
-
-
-ClipManager
-~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.clip.ClipManager
-
-.. autoclass:: mipac.manager.clip.ClipManager
-    :members:
-
-
-AntennaManager
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.antenna.AntennaManager
-
-.. autoclass:: mipac.manager.antenna.AntennaManager
-    :members:
-
-
-ClientAntennaManager
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.antenna.ClientAntennaManager
-
-.. autoclass:: mipac.manager.antenna.ClientAntennaManager
-    :members:
-
 
 ClientFavoriteManager
 ~~~~~~~~~~~~~~~~~~~~~
@@ -956,12 +785,21 @@ FavoriteManager
     :members:
 
 
-EmojiManager
-~~~~~~~~~~~~
+ClientUserManager
+~~~~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.manager.emoji.EmojiManager
+.. attributetable:: mipac.manager.user.ClientUserManager
 
-.. autoclass:: mipac.manager.emoji.EmojiManager
+.. autoclass:: mipac.manager.user.ClientUserManager
+    :members:
+
+
+UserManager
+~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.user.UserManager
+
+.. autoclass:: mipac.manager.user.UserManager
     :members:
 
 
@@ -992,6 +830,60 @@ ClientChannelManager
     :members:
 
 
+UsernameManager
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.username.UsernameManager
+
+.. autoclass:: mipac.manager.username.UsernameManager
+    :members:
+
+
+ClientReactionManager
+~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.reaction.ClientReactionManager
+
+.. autoclass:: mipac.manager.reaction.ClientReactionManager
+    :members:
+
+
+ReactionManager
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.reaction.ReactionManager
+
+.. autoclass:: mipac.manager.reaction.ReactionManager
+    :members:
+
+
+ChartManager
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.chart.ChartManager
+
+.. autoclass:: mipac.manager.chart.ChartManager
+    :members:
+
+
+ClientInviteManager
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.invite.ClientInviteManager
+
+.. autoclass:: mipac.manager.invite.ClientInviteManager
+    :members:
+
+
+InviteManager
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.invite.InviteManager
+
+.. autoclass:: mipac.manager.invite.InviteManager
+    :members:
+
+
 ClientManager
 ~~~~~~~~~~~~~
 
@@ -1019,39 +911,12 @@ NoteManager
     :members:
 
 
-ClientReactionManager
-~~~~~~~~~~~~~~~~~~~~~
+EmojiManager
+~~~~~~~~~~~~
 
-.. attributetable:: mipac.manager.reaction.ClientReactionManager
+.. attributetable:: mipac.manager.emoji.EmojiManager
 
-.. autoclass:: mipac.manager.reaction.ClientReactionManager
-    :members:
-
-
-ReactionManager
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.reaction.ReactionManager
-
-.. autoclass:: mipac.manager.reaction.ReactionManager
-    :members:
-
-
-ClientUserManager
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.user.ClientUserManager
-
-.. autoclass:: mipac.manager.user.ClientUserManager
-    :members:
-
-
-UserManager
-~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.user.UserManager
-
-.. autoclass:: mipac.manager.user.UserManager
+.. autoclass:: mipac.manager.emoji.EmojiManager
     :members:
 
 
@@ -1061,6 +926,186 @@ PagesManager
 .. attributetable:: mipac.manager.page.PagesManager
 
 .. autoclass:: mipac.manager.page.PagesManager
+    :members:
+
+
+HashtagManager
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.hashtag.HashtagManager
+
+.. autoclass:: mipac.manager.hashtag.HashtagManager
+    :members:
+
+
+FederationManager
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.federation.FederationManager
+
+.. autoclass:: mipac.manager.federation.FederationManager
+    :members:
+
+
+AntennaManager
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.antenna.AntennaManager
+
+.. autoclass:: mipac.manager.antenna.AntennaManager
+    :members:
+
+
+ClientAntennaManager
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.antenna.ClientAntennaManager
+
+.. autoclass:: mipac.manager.antenna.ClientAntennaManager
+    :members:
+
+
+ClientFollowManager
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.follow.ClientFollowManager
+
+.. autoclass:: mipac.manager.follow.ClientFollowManager
+    :members:
+
+
+FollowManager
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.follow.FollowManager
+
+.. autoclass:: mipac.manager.follow.FollowManager
+    :members:
+
+
+FollowRequestManager
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.follow.FollowRequestManager
+
+.. autoclass:: mipac.manager.follow.FollowRequestManager
+    :members:
+
+
+ClientPollManager
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.poll.ClientPollManager
+
+.. autoclass:: mipac.manager.poll.ClientPollManager
+    :members:
+
+
+PollManager
+~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.poll.PollManager
+
+.. autoclass:: mipac.manager.poll.PollManager
+    :members:
+
+
+BlockingManager
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.blocking.BlockingManager
+
+.. autoclass:: mipac.manager.blocking.BlockingManager
+    :members:
+
+
+ClientBlockingManager
+~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.blocking.ClientBlockingManager
+
+.. autoclass:: mipac.manager.blocking.ClientBlockingManager
+    :members:
+
+
+MyManager
+~~~~~~~~~
+
+.. attributetable:: mipac.manager.my.MyManager
+
+.. autoclass:: mipac.manager.my.MyManager
+    :members:
+
+
+RoleManager
+~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.role.RoleManager
+
+.. autoclass:: mipac.manager.role.RoleManager
+    :members:
+
+
+ClientClipManager
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.clip.ClientClipManager
+
+.. autoclass:: mipac.manager.clip.ClientClipManager
+    :members:
+
+
+ClipManager
+~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.clip.ClipManager
+
+.. autoclass:: mipac.manager.clip.ClipManager
+    :members:
+
+
+ClientFolderManager
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.drive.folders.ClientFolderManager
+
+.. autoclass:: mipac.manager.drive.folders.ClientFolderManager
+    :members:
+
+
+FolderManager
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.drive.folders.FolderManager
+
+.. autoclass:: mipac.manager.drive.folders.FolderManager
+    :members:
+
+
+DriveManager
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.drive.drive.DriveManager
+
+.. autoclass:: mipac.manager.drive.drive.DriveManager
+    :members:
+
+
+ClientFileManager
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.drive.files.ClientFileManager
+
+.. autoclass:: mipac.manager.drive.files.ClientFileManager
+    :members:
+
+
+DriveFileManager
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.drive.files.DriveFileManager
+
+.. autoclass:: mipac.manager.drive.files.DriveFileManager
     :members:
 
 
@@ -1109,60 +1154,6 @@ UserListManager
     :members:
 
 
-ClientFolderManager
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.drive.folders.ClientFolderManager
-
-.. autoclass:: mipac.manager.drive.folders.ClientFolderManager
-    :members:
-
-
-FolderManager
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.drive.folders.FolderManager
-
-.. autoclass:: mipac.manager.drive.folders.FolderManager
-    :members:
-
-
-ClientFileManager
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.drive.files.ClientFileManager
-
-.. autoclass:: mipac.manager.drive.files.ClientFileManager
-    :members:
-
-
-DriveFileManager
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.drive.files.DriveFileManager
-
-.. autoclass:: mipac.manager.drive.files.DriveFileManager
-    :members:
-
-
-DriveManager
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.drive.drive.DriveManager
-
-.. autoclass:: mipac.manager.drive.drive.DriveManager
-    :members:
-
-
-AdminInviteManager
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.invite.AdminInviteManager
-
-.. autoclass:: mipac.manager.admins.invite.AdminInviteManager
-    :members:
-
-
 ClientSystemWebhookManager
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -1187,6 +1178,87 @@ AdminAccountManager
 .. attributetable:: mipac.manager.admins.accounts.AdminAccountManager
 
 .. autoclass:: mipac.manager.admins.accounts.AdminAccountManager
+    :members:
+
+
+AdminUserManager
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.user.AdminUserManager
+
+.. autoclass:: mipac.manager.admins.user.AdminUserManager
+    :members:
+
+
+ClientAdminUserManager
+~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.user.ClientAdminUserManager
+
+.. autoclass:: mipac.manager.admins.user.ClientAdminUserManager
+    :members:
+
+
+AdminDriveManager
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.drive.AdminDriveManager
+
+.. autoclass:: mipac.manager.admins.drive.AdminDriveManager
+    :members:
+
+
+AdminInviteManager
+~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.invite.AdminInviteManager
+
+.. autoclass:: mipac.manager.admins.invite.AdminInviteManager
+    :members:
+
+
+AdminEmojiManager
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.emoji.AdminEmojiManager
+
+.. autoclass:: mipac.manager.admins.emoji.AdminEmojiManager
+    :members:
+
+
+ClientAdminEmojiManager
+~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.emoji.ClientAdminEmojiManager
+
+.. autoclass:: mipac.manager.admins.emoji.ClientAdminEmojiManager
+    :members:
+
+
+AdminAdManager
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.ad.AdminAdManager
+
+.. autoclass:: mipac.manager.admins.ad.AdminAdManager
+    :members:
+
+
+ClientAdminAdManager
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.ad.ClientAdminAdManager
+
+.. autoclass:: mipac.manager.admins.ad.ClientAdminAdManager
+    :members:
+
+
+AdminManager
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.manager.admins.admin.AdminManager
+
+.. autoclass:: mipac.manager.admins.admin.AdminManager
     :members:
 
 
@@ -1226,42 +1298,6 @@ ClientAdminRoleManager
     :members:
 
 
-AdminAdManager
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.ad.AdminAdManager
-
-.. autoclass:: mipac.manager.admins.ad.AdminAdManager
-    :members:
-
-
-ClientAdminAdManager
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.ad.ClientAdminAdManager
-
-.. autoclass:: mipac.manager.admins.ad.ClientAdminAdManager
-    :members:
-
-
-AdminEmojiManager
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.emoji.AdminEmojiManager
-
-.. autoclass:: mipac.manager.admins.emoji.AdminEmojiManager
-    :members:
-
-
-ClientAdminEmojiManager
-~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.emoji.ClientAdminEmojiManager
-
-.. autoclass:: mipac.manager.admins.emoji.ClientAdminEmojiManager
-    :members:
-
-
 AdminAvatarDecorationManager
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -1278,269 +1314,8 @@ ClientAdminAvatarDecorationManager
 
 .. autoclass:: mipac.manager.admins.avatar_decorations.ClientAdminAvatarDecorationManager
     :members:
-
-
-AdminManager
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.admin.AdminManager
-
-.. autoclass:: mipac.manager.admins.admin.AdminManager
-    :members:
-
-
-AdminDriveManager
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.drive.AdminDriveManager
-
-.. autoclass:: mipac.manager.admins.drive.AdminDriveManager
-    :members:
-
-
-AdminUserManager
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.user.AdminUserManager
-
-.. autoclass:: mipac.manager.admins.user.AdminUserManager
-    :members:
-
-
-ClientAdminUserManager
-~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.manager.admins.user.ClientAdminUserManager
-
-.. autoclass:: mipac.manager.admins.user.ClientAdminUserManager
-    :members:
 Actions
 -------
-
-ClientInviteActions
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.invite.ClientInviteActions
-
-.. autoclass:: mipac.actions.invite.ClientInviteActions
-    :members:
-
-
-InviteActions
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.invite.InviteActions
-
-.. autoclass:: mipac.actions.invite.InviteActions
-    :members:
-
-
-SharedInviteActions
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.invite.SharedInviteActions
-
-.. autoclass:: mipac.actions.invite.SharedInviteActions
-    :members:
-
-
-MyActions
-~~~~~~~~~
-
-.. attributetable:: mipac.actions.my.MyActions
-
-.. autoclass:: mipac.actions.my.MyActions
-    :members:
-
-
-HashtagActions
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.hashtag.HashtagActions
-
-.. autoclass:: mipac.actions.hashtag.HashtagActions
-    :members:
-
-
-RoleActions
-~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.role.RoleActions
-
-.. autoclass:: mipac.actions.role.RoleActions
-    :members:
-
-
-BlockingActions
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.blocking.BlockingActions
-
-.. autoclass:: mipac.actions.blocking.BlockingActions
-    :members:
-
-
-ClientBlockingActions
-~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.blocking.ClientBlockingActions
-
-.. autoclass:: mipac.actions.blocking.ClientBlockingActions
-    :members:
-
-
-SharedBlockingActions
-~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.blocking.SharedBlockingActions
-
-.. autoclass:: mipac.actions.blocking.SharedBlockingActions
-    :members:
-
-
-ClientFollowActions
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.follow.ClientFollowActions
-
-.. autoclass:: mipac.actions.follow.ClientFollowActions
-    :members:
-
-
-FollowActions
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.follow.FollowActions
-
-.. autoclass:: mipac.actions.follow.FollowActions
-    :members:
-
-
-FollowRequestActions
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.follow.FollowRequestActions
-
-.. autoclass:: mipac.actions.follow.FollowRequestActions
-    :members:
-
-
-SharedFollowActions
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.follow.SharedFollowActions
-
-.. autoclass:: mipac.actions.follow.SharedFollowActions
-    :members:
-
-
-UsernameActions
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.username.UsernameActions
-
-.. autoclass:: mipac.actions.username.UsernameActions
-    :members:
-
-
-ClientPollActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.poll.ClientPollActions
-
-.. autoclass:: mipac.actions.poll.ClientPollActions
-    :members:
-
-
-PollActions
-~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.poll.PollActions
-
-.. autoclass:: mipac.actions.poll.PollActions
-    :members:
-
-
-SharedPollActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.poll.SharedPollActions
-
-.. autoclass:: mipac.actions.poll.SharedPollActions
-    :members:
-
-
-ChartActions
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.chart.ChartActions
-
-.. autoclass:: mipac.actions.chart.ChartActions
-    :members:
-
-
-FederationActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.federation.FederationActions
-
-.. autoclass:: mipac.actions.federation.FederationActions
-    :members:
-
-
-ClientClipActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.clip.ClientClipActions
-
-.. autoclass:: mipac.actions.clip.ClientClipActions
-    :members:
-
-
-ClipActions
-~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.clip.ClipActions
-
-.. autoclass:: mipac.actions.clip.ClipActions
-    :members:
-
-
-SharedClipActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.clip.SharedClipActions
-
-.. autoclass:: mipac.actions.clip.SharedClipActions
-    :members:
-
-
-AntennaActions
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.antenna.AntennaActions
-
-.. autoclass:: mipac.actions.antenna.AntennaActions
-    :members:
-
-
-ClientAntennaActions
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.antenna.ClientAntennaActions
-
-.. autoclass:: mipac.actions.antenna.ClientAntennaActions
-    :members:
-
-
-SharedAntennaActions
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.antenna.SharedAntennaActions
-
-.. autoclass:: mipac.actions.antenna.SharedAntennaActions
-    :members:
-
 
 ClientFavoriteActions
 ~~~~~~~~~~~~~~~~~~~~~
@@ -1569,12 +1344,30 @@ SharedFavoriteActions
     :members:
 
 
-EmojiActions
-~~~~~~~~~~~~
+ClientUserActions
+~~~~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.actions.emoji.EmojiActions
+.. attributetable:: mipac.actions.user.ClientUserActions
 
-.. autoclass:: mipac.actions.emoji.EmojiActions
+.. autoclass:: mipac.actions.user.ClientUserActions
+    :members:
+
+
+SharedUserActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.user.SharedUserActions
+
+.. autoclass:: mipac.actions.user.SharedUserActions
+    :members:
+
+
+UserActions
+~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.user.UserActions
+
+.. autoclass:: mipac.actions.user.UserActions
     :members:
 
 
@@ -1611,6 +1404,78 @@ SharedChannelActions
 .. attributetable:: mipac.actions.channel.SharedChannelActions
 
 .. autoclass:: mipac.actions.channel.SharedChannelActions
+    :members:
+
+
+UsernameActions
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.username.UsernameActions
+
+.. autoclass:: mipac.actions.username.UsernameActions
+    :members:
+
+
+ClientReactionActions
+~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.reaction.ClientReactionActions
+
+.. autoclass:: mipac.actions.reaction.ClientReactionActions
+    :members:
+
+
+ReactionActions
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.reaction.ReactionActions
+
+.. autoclass:: mipac.actions.reaction.ReactionActions
+    :members:
+
+
+SharedReactionActions
+~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.reaction.SharedReactionActions
+
+.. autoclass:: mipac.actions.reaction.SharedReactionActions
+    :members:
+
+
+ChartActions
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.chart.ChartActions
+
+.. autoclass:: mipac.actions.chart.ChartActions
+    :members:
+
+
+ClientInviteActions
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.invite.ClientInviteActions
+
+.. autoclass:: mipac.actions.invite.ClientInviteActions
+    :members:
+
+
+InviteActions
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.invite.InviteActions
+
+.. autoclass:: mipac.actions.invite.InviteActions
+    :members:
+
+
+SharedInviteActions
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.invite.SharedInviteActions
+
+.. autoclass:: mipac.actions.invite.SharedInviteActions
     :members:
 
 
@@ -1656,57 +1521,264 @@ SharedNoteActions
     :members:
 
 
-ClientReactionActions
-~~~~~~~~~~~~~~~~~~~~~
+EmojiActions
+~~~~~~~~~~~~
 
-.. attributetable:: mipac.actions.reaction.ClientReactionActions
+.. attributetable:: mipac.actions.emoji.EmojiActions
 
-.. autoclass:: mipac.actions.reaction.ClientReactionActions
+.. autoclass:: mipac.actions.emoji.EmojiActions
     :members:
 
 
-ReactionActions
-~~~~~~~~~~~~~~~
+HashtagActions
+~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.actions.reaction.ReactionActions
+.. attributetable:: mipac.actions.hashtag.HashtagActions
 
-.. autoclass:: mipac.actions.reaction.ReactionActions
+.. autoclass:: mipac.actions.hashtag.HashtagActions
     :members:
 
 
-SharedReactionActions
-~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.reaction.SharedReactionActions
-
-.. autoclass:: mipac.actions.reaction.SharedReactionActions
-    :members:
-
-
-ClientUserActions
+FederationActions
 ~~~~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.actions.user.ClientUserActions
+.. attributetable:: mipac.actions.federation.FederationActions
 
-.. autoclass:: mipac.actions.user.ClientUserActions
+.. autoclass:: mipac.actions.federation.FederationActions
     :members:
 
 
-SharedUserActions
+AntennaActions
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.antenna.AntennaActions
+
+.. autoclass:: mipac.actions.antenna.AntennaActions
+    :members:
+
+
+ClientAntennaActions
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.antenna.ClientAntennaActions
+
+.. autoclass:: mipac.actions.antenna.ClientAntennaActions
+    :members:
+
+
+SharedAntennaActions
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.antenna.SharedAntennaActions
+
+.. autoclass:: mipac.actions.antenna.SharedAntennaActions
+    :members:
+
+
+ClientFollowActions
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.follow.ClientFollowActions
+
+.. autoclass:: mipac.actions.follow.ClientFollowActions
+    :members:
+
+
+FollowActions
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.follow.FollowActions
+
+.. autoclass:: mipac.actions.follow.FollowActions
+    :members:
+
+
+FollowRequestActions
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.follow.FollowRequestActions
+
+.. autoclass:: mipac.actions.follow.FollowRequestActions
+    :members:
+
+
+SharedFollowActions
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.follow.SharedFollowActions
+
+.. autoclass:: mipac.actions.follow.SharedFollowActions
+    :members:
+
+
+ClientPollActions
 ~~~~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.actions.user.SharedUserActions
+.. attributetable:: mipac.actions.poll.ClientPollActions
 
-.. autoclass:: mipac.actions.user.SharedUserActions
+.. autoclass:: mipac.actions.poll.ClientPollActions
     :members:
 
 
-UserActions
+PollActions
 ~~~~~~~~~~~
 
-.. attributetable:: mipac.actions.user.UserActions
+.. attributetable:: mipac.actions.poll.PollActions
 
-.. autoclass:: mipac.actions.user.UserActions
+.. autoclass:: mipac.actions.poll.PollActions
+    :members:
+
+
+SharedPollActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.poll.SharedPollActions
+
+.. autoclass:: mipac.actions.poll.SharedPollActions
+    :members:
+
+
+BlockingActions
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.blocking.BlockingActions
+
+.. autoclass:: mipac.actions.blocking.BlockingActions
+    :members:
+
+
+ClientBlockingActions
+~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.blocking.ClientBlockingActions
+
+.. autoclass:: mipac.actions.blocking.ClientBlockingActions
+    :members:
+
+
+SharedBlockingActions
+~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.blocking.SharedBlockingActions
+
+.. autoclass:: mipac.actions.blocking.SharedBlockingActions
+    :members:
+
+
+MyActions
+~~~~~~~~~
+
+.. attributetable:: mipac.actions.my.MyActions
+
+.. autoclass:: mipac.actions.my.MyActions
+    :members:
+
+
+RoleActions
+~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.role.RoleActions
+
+.. autoclass:: mipac.actions.role.RoleActions
+    :members:
+
+
+ClientClipActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.clip.ClientClipActions
+
+.. autoclass:: mipac.actions.clip.ClientClipActions
+    :members:
+
+
+ClipActions
+~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.clip.ClipActions
+
+.. autoclass:: mipac.actions.clip.ClipActions
+    :members:
+
+
+SharedClipActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.clip.SharedClipActions
+
+.. autoclass:: mipac.actions.clip.SharedClipActions
+    :members:
+
+
+ClientFileActionsInFolder
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.folders.ClientFileActionsInFolder
+
+.. autoclass:: mipac.actions.drive.folders.ClientFileActionsInFolder
+    :members:
+
+
+ClientFolderActions
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.folders.ClientFolderActions
+
+.. autoclass:: mipac.actions.drive.folders.ClientFolderActions
+    :members:
+
+
+FolderActions
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.folders.FolderActions
+
+.. autoclass:: mipac.actions.drive.folders.FolderActions
+    :members:
+
+
+SharedFolderActions
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.folders.SharedFolderActions
+
+.. autoclass:: mipac.actions.drive.folders.SharedFolderActions
+    :members:
+
+
+DriveActions
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.drive.DriveActions
+
+.. autoclass:: mipac.actions.drive.drive.DriveActions
+    :members:
+
+
+ClientFileActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.files.ClientFileActions
+
+.. autoclass:: mipac.actions.drive.files.ClientFileActions
+    :members:
+
+
+FileActions
+~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.files.FileActions
+
+.. autoclass:: mipac.actions.drive.files.FileActions
+    :members:
+
+
+SharedFileActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.drive.files.SharedFileActions
+
+.. autoclass:: mipac.actions.drive.files.SharedFileActions
     :members:
 
 
@@ -1782,87 +1854,6 @@ UserListActions
     :members:
 
 
-ClientFileActionsInFolder
-~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.folders.ClientFileActionsInFolder
-
-.. autoclass:: mipac.actions.drive.folders.ClientFileActionsInFolder
-    :members:
-
-
-ClientFolderActions
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.folders.ClientFolderActions
-
-.. autoclass:: mipac.actions.drive.folders.ClientFolderActions
-    :members:
-
-
-FolderActions
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.folders.FolderActions
-
-.. autoclass:: mipac.actions.drive.folders.FolderActions
-    :members:
-
-
-SharedFolderActions
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.folders.SharedFolderActions
-
-.. autoclass:: mipac.actions.drive.folders.SharedFolderActions
-    :members:
-
-
-ClientFileActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.files.ClientFileActions
-
-.. autoclass:: mipac.actions.drive.files.ClientFileActions
-    :members:
-
-
-FileActions
-~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.files.FileActions
-
-.. autoclass:: mipac.actions.drive.files.FileActions
-    :members:
-
-
-SharedFileActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.files.SharedFileActions
-
-.. autoclass:: mipac.actions.drive.files.SharedFileActions
-    :members:
-
-
-DriveActions
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.drive.drive.DriveActions
-
-.. autoclass:: mipac.actions.drive.drive.DriveActions
-    :members:
-
-
-AdminInviteActions
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.invite.AdminInviteActions
-
-.. autoclass:: mipac.actions.admins.invite.AdminInviteActions
-    :members:
-
-
 ClientSystemWebhookActions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -1896,6 +1887,114 @@ AdminAccountActions
 .. attributetable:: mipac.actions.admins.accounts.AdminAccountActions
 
 .. autoclass:: mipac.actions.admins.accounts.AdminAccountActions
+    :members:
+
+
+AdminUserActions
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.user.AdminUserActions
+
+.. autoclass:: mipac.actions.admins.user.AdminUserActions
+    :members:
+
+
+ClientAdminUserActions
+~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.user.ClientAdminUserActions
+
+.. autoclass:: mipac.actions.admins.user.ClientAdminUserActions
+    :members:
+
+
+SharedAdminUserActions
+~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.user.SharedAdminUserActions
+
+.. autoclass:: mipac.actions.admins.user.SharedAdminUserActions
+    :members:
+
+
+AdminDriveActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.drive.AdminDriveActions
+
+.. autoclass:: mipac.actions.admins.drive.AdminDriveActions
+    :members:
+
+
+AdminInviteActions
+~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.invite.AdminInviteActions
+
+.. autoclass:: mipac.actions.admins.invite.AdminInviteActions
+    :members:
+
+
+AdminEmojiActions
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.emoji.AdminEmojiActions
+
+.. autoclass:: mipac.actions.admins.emoji.AdminEmojiActions
+    :members:
+
+
+ClientAdminEmojiActions
+~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.emoji.ClientAdminEmojiActions
+
+.. autoclass:: mipac.actions.admins.emoji.ClientAdminEmojiActions
+    :members:
+
+
+SharedAdminEmojiActions
+~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.emoji.SharedAdminEmojiActions
+
+.. autoclass:: mipac.actions.admins.emoji.SharedAdminEmojiActions
+    :members:
+
+
+AdminAdActions
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.ad.AdminAdActions
+
+.. autoclass:: mipac.actions.admins.ad.AdminAdActions
+    :members:
+
+
+ClientAdminAdActions
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.ad.ClientAdminAdActions
+
+.. autoclass:: mipac.actions.admins.ad.ClientAdminAdActions
+    :members:
+
+
+SharedAdminAdActions
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.ad.SharedAdminAdActions
+
+.. autoclass:: mipac.actions.admins.ad.SharedAdminAdActions
+    :members:
+
+
+AdminActions
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.actions.admins.admin.AdminActions
+
+.. autoclass:: mipac.actions.admins.admin.AdminActions
     :members:
 
 
@@ -1953,60 +2052,6 @@ SharedAdminRoleActions
     :members:
 
 
-AdminAdActions
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.ad.AdminAdActions
-
-.. autoclass:: mipac.actions.admins.ad.AdminAdActions
-    :members:
-
-
-ClientAdminAdActions
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.ad.ClientAdminAdActions
-
-.. autoclass:: mipac.actions.admins.ad.ClientAdminAdActions
-    :members:
-
-
-SharedAdminAdActions
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.ad.SharedAdminAdActions
-
-.. autoclass:: mipac.actions.admins.ad.SharedAdminAdActions
-    :members:
-
-
-AdminEmojiActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.emoji.AdminEmojiActions
-
-.. autoclass:: mipac.actions.admins.emoji.AdminEmojiActions
-    :members:
-
-
-ClientAdminEmojiActions
-~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.emoji.ClientAdminEmojiActions
-
-.. autoclass:: mipac.actions.admins.emoji.ClientAdminEmojiActions
-    :members:
-
-
-SharedAdminEmojiActions
-~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.emoji.SharedAdminEmojiActions
-
-.. autoclass:: mipac.actions.admins.emoji.SharedAdminEmojiActions
-    :members:
-
-
 AdminAvatarDecorationActions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -2032,71 +2077,8 @@ SharedAvatarDecorationActions
 
 .. autoclass:: mipac.actions.admins.avatar_decorations.SharedAvatarDecorationActions
     :members:
-
-
-AdminActions
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.admin.AdminActions
-
-.. autoclass:: mipac.actions.admins.admin.AdminActions
-    :members:
-
-
-AdminDriveActions
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.drive.AdminDriveActions
-
-.. autoclass:: mipac.actions.admins.drive.AdminDriveActions
-    :members:
-
-
-AdminUserActions
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.user.AdminUserActions
-
-.. autoclass:: mipac.actions.admins.user.AdminUserActions
-    :members:
-
-
-ClientAdminUserActions
-~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.user.ClientAdminUserActions
-
-.. autoclass:: mipac.actions.admins.user.ClientAdminUserActions
-    :members:
-
-
-SharedAdminUserActions
-~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.actions.admins.user.SharedAdminUserActions
-
-.. autoclass:: mipac.actions.admins.user.SharedAdminUserActions
-    :members:
 Type class
 ----------
-
-IInviteCode
-~~~~~~~~~~~
-
-.. attributetable:: mipac.types.invite.IInviteCode
-
-.. autoclass:: mipac.types.invite.IInviteCode
-    :members:
-
-
-IInviteLimit
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.invite.IInviteLimit
-
-.. autoclass:: mipac.types.invite.IInviteLimit
-    :members:
-
 
 ISystemWebhook
 ~~~~~~~~~~~~~~
@@ -2107,363 +2089,12 @@ ISystemWebhook
     :members:
 
 
-IID
-~~~
-
-.. attributetable:: mipac.types.common.IID
-
-.. autoclass:: mipac.types.common.IID
-    :members:
-
-
-IGalleryPost
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.gallery.IGalleryPost
-
-.. autoclass:: mipac.types.gallery.IGalleryPost
-    :members:
-
-
-IHashtag
-~~~~~~~~
-
-.. attributetable:: mipac.types.hashtag.IHashtag
-
-.. autoclass:: mipac.types.hashtag.IHashtag
-    :members:
-
-
-ITrendHashtag
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.hashtag.ITrendHashtag
-
-.. autoclass:: mipac.types.hashtag.ITrendHashtag
-    :members:
-
-
-IBlocking
-~~~~~~~~~
-
-.. attributetable:: mipac.types.blocking.IBlocking
-
-.. autoclass:: mipac.types.blocking.IBlocking
-    :members:
-
-
-IAdminMeta
-~~~~~~~~~~
-
-.. attributetable:: mipac.types.meta.IAdminMeta
-
-.. autoclass:: mipac.types.meta.IAdminMeta
-    :members:
-
-
-IFeatures
-~~~~~~~~~
-
-.. attributetable:: mipac.types.meta.IFeatures
-
-.. autoclass:: mipac.types.meta.IFeatures
-    :members:
-
-
-IMeta
-~~~~~
-
-.. attributetable:: mipac.types.meta.IMeta
-
-.. autoclass:: mipac.types.meta.IMeta
-    :members:
-
-
-IMetaAd
+IMuting
 ~~~~~~~
 
-.. attributetable:: mipac.types.meta.IMetaAd
+.. attributetable:: mipac.types.mute.IMuting
 
-.. autoclass:: mipac.types.meta.IMetaAd
-    :members:
-
-
-IMetaClientOptions
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.meta.IMetaClientOptions
-
-.. autoclass:: mipac.types.meta.IMetaClientOptions
-    :members:
-
-
-IMetaDetailed
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.meta.IMetaDetailed
-
-.. autoclass:: mipac.types.meta.IMetaDetailed
-    :members:
-
-
-IMetaDetailedOnly
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.meta.IMetaDetailedOnly
-
-.. autoclass:: mipac.types.meta.IMetaDetailedOnly
-    :members:
-
-
-IPartialMeta
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.meta.IPartialMeta
-
-.. autoclass:: mipac.types.meta.IPartialMeta
-    :members:
-
-
-IUpdateMetaBody
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.meta.IUpdateMetaBody
-
-.. autoclass:: mipac.types.meta.IUpdateMetaBody
-    :members:
-
-
-IFederationFollowCommon
-~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.follow.IFederationFollowCommon
-
-.. autoclass:: mipac.types.follow.IFederationFollowCommon
-    :members:
-
-
-IFederationFollower
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.follow.IFederationFollower
-
-.. autoclass:: mipac.types.follow.IFederationFollower
-    :members:
-
-
-IFederationFollowing
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.follow.IFederationFollowing
-
-.. autoclass:: mipac.types.follow.IFederationFollowing
-    :members:
-
-
-IFollowRequest
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.follow.IFollowRequest
-
-.. autoclass:: mipac.types.follow.IFollowRequest
-    :members:
-
-
-IAnnouncement
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.announcement.IAnnouncement
-
-.. autoclass:: mipac.types.announcement.IAnnouncement
-    :members:
-
-
-IAnnouncementDetailed
-~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.announcement.IAnnouncementDetailed
-
-.. autoclass:: mipac.types.announcement.IAnnouncementDetailed
-    :members:
-
-
-IUsernameAvailable
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.username.IUsernameAvailable
-
-.. autoclass:: mipac.types.username.IUsernameAvailable
-    :members:
-
-
-ICreatePoll
-~~~~~~~~~~~
-
-.. attributetable:: mipac.types.poll.ICreatePoll
-
-.. autoclass:: mipac.types.poll.ICreatePoll
-    :members:
-
-
-IPoll
-~~~~~
-
-.. attributetable:: mipac.types.poll.IPoll
-
-.. autoclass:: mipac.types.poll.IPoll
-    :members:
-
-
-IPollChoice
-~~~~~~~~~~~
-
-.. attributetable:: mipac.types.poll.IPollChoice
-
-.. autoclass:: mipac.types.poll.IPollChoice
-    :members:
-
-
-IPartialRole
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.roles.IPartialRole
-
-.. autoclass:: mipac.types.roles.IPartialRole
-    :members:
-
-
-IRole
-~~~~~
-
-.. attributetable:: mipac.types.roles.IRole
-
-.. autoclass:: mipac.types.roles.IRole
-    :members:
-
-
-IRolePolicies
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.roles.IRolePolicies
-
-.. autoclass:: mipac.types.roles.IRolePolicies
-    :members:
-
-
-IRoleUser
-~~~~~~~~~
-
-.. attributetable:: mipac.types.roles.IRoleUser
-
-.. autoclass:: mipac.types.roles.IRoleUser
-    :members:
-
-
-IActiveUsersChart
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.chart.IActiveUsersChart
-
-.. autoclass:: mipac.types.chart.IActiveUsersChart
-    :members:
-
-
-IDriveChart
-~~~~~~~~~~~
-
-.. attributetable:: mipac.types.chart.IDriveChart
-
-.. autoclass:: mipac.types.chart.IDriveChart
-    :members:
-
-
-IDriveLocalChart
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.chart.IDriveLocalChart
-
-.. autoclass:: mipac.types.chart.IDriveLocalChart
-    :members:
-
-
-IDriveRemoteChart
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.chart.IDriveRemoteChart
-
-.. autoclass:: mipac.types.chart.IDriveRemoteChart
-    :members:
-
-
-IAchievementNf
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.notification.IAchievementNf
-
-.. autoclass:: mipac.types.notification.IAchievementNf
-    :members:
-
-
-INoteNf
-~~~~~~~
-
-.. attributetable:: mipac.types.notification.INoteNf
-
-.. autoclass:: mipac.types.notification.INoteNf
-    :members:
-
-
-INotification
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.notification.INotification
-
-.. autoclass:: mipac.types.notification.INotification
-    :members:
-
-
-IPollEndNf
-~~~~~~~~~~
-
-.. attributetable:: mipac.types.notification.IPollEndNf
-
-.. autoclass:: mipac.types.notification.IPollEndNf
-    :members:
-
-
-IReactionNf
-~~~~~~~~~~~
-
-.. attributetable:: mipac.types.notification.IReactionNf
-
-.. autoclass:: mipac.types.notification.IReactionNf
-    :members:
-
-
-IUserNf
-~~~~~~~
-
-.. attributetable:: mipac.types.notification.IUserNf
-
-.. autoclass:: mipac.types.notification.IUserNf
-    :members:
-
-
-IClip
-~~~~~
-
-.. attributetable:: mipac.types.clip.IClip
-
-.. autoclass:: mipac.types.clip.IClip
-    :members:
-
-
-IAntenna
-~~~~~~~~
-
-.. attributetable:: mipac.types.antenna.IAntenna
-
-.. autoclass:: mipac.types.antenna.IAntenna
+.. autoclass:: mipac.types.mute.IMuting
     :members:
 
 
@@ -2521,327 +2152,12 @@ IInstanceLite
     :members:
 
 
-EmojiPayload
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.emoji.EmojiPayload
-
-.. autoclass:: mipac.types.emoji.EmojiPayload
-    :members:
-
-
-ICustomEmoji
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.emoji.ICustomEmoji
-
-.. autoclass:: mipac.types.emoji.ICustomEmoji
-    :members:
-
-
-ICustomEmojiLite
-~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.emoji.ICustomEmojiLite
-
-.. autoclass:: mipac.types.emoji.ICustomEmojiLite
-    :members:
-
-
-ICustomEmojiLiteRequired
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.emoji.ICustomEmojiLiteRequired
-
-.. autoclass:: mipac.types.emoji.ICustomEmojiLiteRequired
-    :members:
-
-
-IEmojiDetailed
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.emoji.IEmojiDetailed
-
-.. autoclass:: mipac.types.emoji.IEmojiDetailed
-    :members:
-
-
-IEmojiSimple
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.emoji.IEmojiSimple
-
-.. autoclass:: mipac.types.emoji.IEmojiSimple
-    :members:
-
-
-IApp
-~~~~
-
-.. attributetable:: mipac.types.app.IApp
-
-.. autoclass:: mipac.types.app.IApp
-    :members:
-
-
-IChannel
-~~~~~~~~
-
-.. attributetable:: mipac.types.channel.IChannel
-
-.. autoclass:: mipac.types.channel.IChannel
-    :members:
-
-
-IIndexStat
-~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.IIndexStat
-
-.. autoclass:: mipac.types.admin.IIndexStat
-    :members:
-
-
-IModerationLog
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.IModerationLog
-
-.. autoclass:: mipac.types.admin.IModerationLog
-    :members:
-
-
-IServerInfo
-~~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.IServerInfo
-
-.. autoclass:: mipac.types.admin.IServerInfo
-    :members:
-
-
-IServerInfoCpu
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.IServerInfoCpu
-
-.. autoclass:: mipac.types.admin.IServerInfoCpu
-    :members:
-
-
-IServerInfoFs
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.IServerInfoFs
-
-.. autoclass:: mipac.types.admin.IServerInfoFs
-    :members:
-
-
-IServerInfoMem
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.IServerInfoMem
-
-.. autoclass:: mipac.types.admin.IServerInfoMem
-    :members:
-
-
-IServerInfoNet
-~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.IServerInfoNet
-
-.. autoclass:: mipac.types.admin.IServerInfoNet
-    :members:
-
-
-ITableStats
-~~~~~~~~~~~
-
-.. attributetable:: mipac.types.admin.ITableStats
-
-.. autoclass:: mipac.types.admin.ITableStats
-    :members:
-
-
-IUserIP
-~~~~~~~
-
-.. attributetable:: mipac.types.admin.IUserIP
-
-.. autoclass:: mipac.types.admin.IUserIP
-    :members:
-
-
-IMuting
-~~~~~~~
-
-.. attributetable:: mipac.types.mute.IMuting
-
-.. autoclass:: mipac.types.mute.IMuting
-    :members:
-
-
-ICreatedNote
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.ICreatedNote
-
-.. autoclass:: mipac.types.note.ICreatedNote
-    :members:
-
-
-INote
-~~~~~
-
-.. attributetable:: mipac.types.note.INote
-
-.. autoclass:: mipac.types.note.INote
-    :members:
-
-
-INoteChannel
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteChannel
-
-.. autoclass:: mipac.types.note.INoteChannel
-    :members:
-
-
-INoteReaction
-~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteReaction
-
-.. autoclass:: mipac.types.note.INoteReaction
-    :members:
-
-
-INoteState
-~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteState
-
-.. autoclass:: mipac.types.note.INoteState
-    :members:
-
-
-INoteTranslateResult
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteTranslateResult
-
-.. autoclass:: mipac.types.note.INoteTranslateResult
-    :members:
-
-
-INoteUpdated
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteUpdated
-
-.. autoclass:: mipac.types.note.INoteUpdated
-    :members:
-
-
-INoteUpdatedDelete
-~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteUpdatedDelete
-
-.. autoclass:: mipac.types.note.INoteUpdatedDelete
-    :members:
-
-
-INoteUpdatedDeleteBody
-~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteUpdatedDeleteBody
-
-.. autoclass:: mipac.types.note.INoteUpdatedDeleteBody
-    :members:
-
-
-INoteUpdatedReaction
-~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteUpdatedReaction
-
-.. autoclass:: mipac.types.note.INoteUpdatedReaction
-    :members:
-
-
-INoteUpdatedReactionBody
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.note.INoteUpdatedReactionBody
-
-.. autoclass:: mipac.types.note.INoteUpdatedReactionBody
-    :members:
-
-
-NoteReactionPayload
-~~~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.reaction.NoteReactionPayload
-
-.. autoclass:: mipac.types.reaction.NoteReactionPayload
-    :members:
-
-
 IAd
 ~~~
 
 .. attributetable:: mipac.types.ads.IAd
 
 .. autoclass:: mipac.types.ads.IAd
-    :members:
-
-
-IDriveStatus
-~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.drive.IDriveStatus
-
-.. autoclass:: mipac.types.drive.IDriveStatus
-    :members:
-
-
-IFile
-~~~~~
-
-.. attributetable:: mipac.types.drive.IFile
-
-.. autoclass:: mipac.types.drive.IFile
-    :members:
-
-
-IFileProperties
-~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.drive.IFileProperties
-
-.. autoclass:: mipac.types.drive.IFileProperties
-    :members:
-
-
-IFolder
-~~~~~~~
-
-.. attributetable:: mipac.types.drive.IFolder
-
-.. autoclass:: mipac.types.drive.IFolder
-    :members:
-
-
-IAvatarDecoration
-~~~~~~~~~~~~~~~~~
-
-.. attributetable:: mipac.types.avatar_decoration.IAvatarDecoration
-
-.. autoclass:: mipac.types.avatar_decoration.IAvatarDecoration
     :members:
 
 
@@ -3040,6 +2356,429 @@ NotificationRecieveConfigWithUserList
     :members:
 
 
+IApp
+~~~~
+
+.. attributetable:: mipac.types.app.IApp
+
+.. autoclass:: mipac.types.app.IApp
+    :members:
+
+
+IChannel
+~~~~~~~~
+
+.. attributetable:: mipac.types.channel.IChannel
+
+.. autoclass:: mipac.types.channel.IChannel
+    :members:
+
+
+IAdminMeta
+~~~~~~~~~~
+
+.. attributetable:: mipac.types.meta.IAdminMeta
+
+.. autoclass:: mipac.types.meta.IAdminMeta
+    :members:
+
+
+IFeatures
+~~~~~~~~~
+
+.. attributetable:: mipac.types.meta.IFeatures
+
+.. autoclass:: mipac.types.meta.IFeatures
+    :members:
+
+
+IMeta
+~~~~~
+
+.. attributetable:: mipac.types.meta.IMeta
+
+.. autoclass:: mipac.types.meta.IMeta
+    :members:
+
+
+IMetaAd
+~~~~~~~
+
+.. attributetable:: mipac.types.meta.IMetaAd
+
+.. autoclass:: mipac.types.meta.IMetaAd
+    :members:
+
+
+IMetaClientOptions
+~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.meta.IMetaClientOptions
+
+.. autoclass:: mipac.types.meta.IMetaClientOptions
+    :members:
+
+
+IMetaDetailed
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.meta.IMetaDetailed
+
+.. autoclass:: mipac.types.meta.IMetaDetailed
+    :members:
+
+
+IMetaDetailedOnly
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.meta.IMetaDetailedOnly
+
+.. autoclass:: mipac.types.meta.IMetaDetailedOnly
+    :members:
+
+
+IPartialMeta
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.meta.IPartialMeta
+
+.. autoclass:: mipac.types.meta.IPartialMeta
+    :members:
+
+
+IUpdateMetaBody
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.meta.IUpdateMetaBody
+
+.. autoclass:: mipac.types.meta.IUpdateMetaBody
+    :members:
+
+
+IUsernameAvailable
+~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.username.IUsernameAvailable
+
+.. autoclass:: mipac.types.username.IUsernameAvailable
+    :members:
+
+
+IAchievementNf
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.notification.IAchievementNf
+
+.. autoclass:: mipac.types.notification.IAchievementNf
+    :members:
+
+
+INoteNf
+~~~~~~~
+
+.. attributetable:: mipac.types.notification.INoteNf
+
+.. autoclass:: mipac.types.notification.INoteNf
+    :members:
+
+
+INotification
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.notification.INotification
+
+.. autoclass:: mipac.types.notification.INotification
+    :members:
+
+
+IPollEndNf
+~~~~~~~~~~
+
+.. attributetable:: mipac.types.notification.IPollEndNf
+
+.. autoclass:: mipac.types.notification.IPollEndNf
+    :members:
+
+
+IReactionNf
+~~~~~~~~~~~
+
+.. attributetable:: mipac.types.notification.IReactionNf
+
+.. autoclass:: mipac.types.notification.IReactionNf
+    :members:
+
+
+IUserNf
+~~~~~~~
+
+.. attributetable:: mipac.types.notification.IUserNf
+
+.. autoclass:: mipac.types.notification.IUserNf
+    :members:
+
+
+NoteReactionPayload
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.reaction.NoteReactionPayload
+
+.. autoclass:: mipac.types.reaction.NoteReactionPayload
+    :members:
+
+
+IActiveUsersChart
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.chart.IActiveUsersChart
+
+.. autoclass:: mipac.types.chart.IActiveUsersChart
+    :members:
+
+
+IDriveChart
+~~~~~~~~~~~
+
+.. attributetable:: mipac.types.chart.IDriveChart
+
+.. autoclass:: mipac.types.chart.IDriveChart
+    :members:
+
+
+IDriveLocalChart
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.chart.IDriveLocalChart
+
+.. autoclass:: mipac.types.chart.IDriveLocalChart
+    :members:
+
+
+IDriveRemoteChart
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.chart.IDriveRemoteChart
+
+.. autoclass:: mipac.types.chart.IDriveRemoteChart
+    :members:
+
+
+IDriveStatus
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.drive.IDriveStatus
+
+.. autoclass:: mipac.types.drive.IDriveStatus
+    :members:
+
+
+IFile
+~~~~~
+
+.. attributetable:: mipac.types.drive.IFile
+
+.. autoclass:: mipac.types.drive.IFile
+    :members:
+
+
+IFileProperties
+~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.drive.IFileProperties
+
+.. autoclass:: mipac.types.drive.IFileProperties
+    :members:
+
+
+IFolder
+~~~~~~~
+
+.. attributetable:: mipac.types.drive.IFolder
+
+.. autoclass:: mipac.types.drive.IFolder
+    :members:
+
+
+IGalleryPost
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.gallery.IGalleryPost
+
+.. autoclass:: mipac.types.gallery.IGalleryPost
+    :members:
+
+
+IInviteCode
+~~~~~~~~~~~
+
+.. attributetable:: mipac.types.invite.IInviteCode
+
+.. autoclass:: mipac.types.invite.IInviteCode
+    :members:
+
+
+IInviteLimit
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.invite.IInviteLimit
+
+.. autoclass:: mipac.types.invite.IInviteLimit
+    :members:
+
+
+ICreatedNote
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.ICreatedNote
+
+.. autoclass:: mipac.types.note.ICreatedNote
+    :members:
+
+
+INote
+~~~~~
+
+.. attributetable:: mipac.types.note.INote
+
+.. autoclass:: mipac.types.note.INote
+    :members:
+
+
+INoteChannel
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteChannel
+
+.. autoclass:: mipac.types.note.INoteChannel
+    :members:
+
+
+INoteReaction
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteReaction
+
+.. autoclass:: mipac.types.note.INoteReaction
+    :members:
+
+
+INoteState
+~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteState
+
+.. autoclass:: mipac.types.note.INoteState
+    :members:
+
+
+INoteTranslateResult
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteTranslateResult
+
+.. autoclass:: mipac.types.note.INoteTranslateResult
+    :members:
+
+
+INoteUpdated
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteUpdated
+
+.. autoclass:: mipac.types.note.INoteUpdated
+    :members:
+
+
+INoteUpdatedDelete
+~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteUpdatedDelete
+
+.. autoclass:: mipac.types.note.INoteUpdatedDelete
+    :members:
+
+
+INoteUpdatedDeleteBody
+~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteUpdatedDeleteBody
+
+.. autoclass:: mipac.types.note.INoteUpdatedDeleteBody
+    :members:
+
+
+INoteUpdatedReaction
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteUpdatedReaction
+
+.. autoclass:: mipac.types.note.INoteUpdatedReaction
+    :members:
+
+
+INoteUpdatedReactionBody
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.note.INoteUpdatedReactionBody
+
+.. autoclass:: mipac.types.note.INoteUpdatedReactionBody
+    :members:
+
+
+EmojiPayload
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.emoji.EmojiPayload
+
+.. autoclass:: mipac.types.emoji.EmojiPayload
+    :members:
+
+
+ICustomEmoji
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.emoji.ICustomEmoji
+
+.. autoclass:: mipac.types.emoji.ICustomEmoji
+    :members:
+
+
+ICustomEmojiLite
+~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.emoji.ICustomEmojiLite
+
+.. autoclass:: mipac.types.emoji.ICustomEmojiLite
+    :members:
+
+
+ICustomEmojiLiteRequired
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.emoji.ICustomEmojiLiteRequired
+
+.. autoclass:: mipac.types.emoji.ICustomEmojiLiteRequired
+    :members:
+
+
+IEmojiDetailed
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.emoji.IEmojiDetailed
+
+.. autoclass:: mipac.types.emoji.IEmojiDetailed
+    :members:
+
+
+IEmojiSimple
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.emoji.IEmojiSimple
+
+.. autoclass:: mipac.types.emoji.IEmojiSimple
+    :members:
+
+
 AttachedFilePayload
 ~~~~~~~~~~~~~~~~~~~
 
@@ -3109,6 +2848,267 @@ VariablePayload
 .. attributetable:: mipac.types.page.VariablePayload
 
 .. autoclass:: mipac.types.page.VariablePayload
+    :members:
+
+
+IAvatarDecoration
+~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.avatar_decoration.IAvatarDecoration
+
+.. autoclass:: mipac.types.avatar_decoration.IAvatarDecoration
+    :members:
+
+
+IHashtag
+~~~~~~~~
+
+.. attributetable:: mipac.types.hashtag.IHashtag
+
+.. autoclass:: mipac.types.hashtag.IHashtag
+    :members:
+
+
+ITrendHashtag
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.hashtag.ITrendHashtag
+
+.. autoclass:: mipac.types.hashtag.ITrendHashtag
+    :members:
+
+
+IID
+~~~
+
+.. attributetable:: mipac.types.common.IID
+
+.. autoclass:: mipac.types.common.IID
+    :members:
+
+
+IIndexStat
+~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.IIndexStat
+
+.. autoclass:: mipac.types.admin.IIndexStat
+    :members:
+
+
+IModerationLog
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.IModerationLog
+
+.. autoclass:: mipac.types.admin.IModerationLog
+    :members:
+
+
+IServerInfo
+~~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.IServerInfo
+
+.. autoclass:: mipac.types.admin.IServerInfo
+    :members:
+
+
+IServerInfoCpu
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.IServerInfoCpu
+
+.. autoclass:: mipac.types.admin.IServerInfoCpu
+    :members:
+
+
+IServerInfoFs
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.IServerInfoFs
+
+.. autoclass:: mipac.types.admin.IServerInfoFs
+    :members:
+
+
+IServerInfoMem
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.IServerInfoMem
+
+.. autoclass:: mipac.types.admin.IServerInfoMem
+    :members:
+
+
+IServerInfoNet
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.IServerInfoNet
+
+.. autoclass:: mipac.types.admin.IServerInfoNet
+    :members:
+
+
+ITableStats
+~~~~~~~~~~~
+
+.. attributetable:: mipac.types.admin.ITableStats
+
+.. autoclass:: mipac.types.admin.ITableStats
+    :members:
+
+
+IUserIP
+~~~~~~~
+
+.. attributetable:: mipac.types.admin.IUserIP
+
+.. autoclass:: mipac.types.admin.IUserIP
+    :members:
+
+
+IAnnouncement
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.announcement.IAnnouncement
+
+.. autoclass:: mipac.types.announcement.IAnnouncement
+    :members:
+
+
+IAnnouncementDetailed
+~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.announcement.IAnnouncementDetailed
+
+.. autoclass:: mipac.types.announcement.IAnnouncementDetailed
+    :members:
+
+
+IPartialRole
+~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.roles.IPartialRole
+
+.. autoclass:: mipac.types.roles.IPartialRole
+    :members:
+
+
+IRole
+~~~~~
+
+.. attributetable:: mipac.types.roles.IRole
+
+.. autoclass:: mipac.types.roles.IRole
+    :members:
+
+
+IRolePolicies
+~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.roles.IRolePolicies
+
+.. autoclass:: mipac.types.roles.IRolePolicies
+    :members:
+
+
+IRoleUser
+~~~~~~~~~
+
+.. attributetable:: mipac.types.roles.IRoleUser
+
+.. autoclass:: mipac.types.roles.IRoleUser
+    :members:
+
+
+IAntenna
+~~~~~~~~
+
+.. attributetable:: mipac.types.antenna.IAntenna
+
+.. autoclass:: mipac.types.antenna.IAntenna
+    :members:
+
+
+IFederationFollowCommon
+~~~~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.follow.IFederationFollowCommon
+
+.. autoclass:: mipac.types.follow.IFederationFollowCommon
+    :members:
+
+
+IFederationFollower
+~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.follow.IFederationFollower
+
+.. autoclass:: mipac.types.follow.IFederationFollower
+    :members:
+
+
+IFederationFollowing
+~~~~~~~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.follow.IFederationFollowing
+
+.. autoclass:: mipac.types.follow.IFederationFollowing
+    :members:
+
+
+IFollowRequest
+~~~~~~~~~~~~~~
+
+.. attributetable:: mipac.types.follow.IFollowRequest
+
+.. autoclass:: mipac.types.follow.IFollowRequest
+    :members:
+
+
+ICreatePoll
+~~~~~~~~~~~
+
+.. attributetable:: mipac.types.poll.ICreatePoll
+
+.. autoclass:: mipac.types.poll.ICreatePoll
+    :members:
+
+
+IPoll
+~~~~~
+
+.. attributetable:: mipac.types.poll.IPoll
+
+.. autoclass:: mipac.types.poll.IPoll
+    :members:
+
+
+IPollChoice
+~~~~~~~~~~~
+
+.. attributetable:: mipac.types.poll.IPollChoice
+
+.. autoclass:: mipac.types.poll.IPollChoice
+    :members:
+
+
+IBlocking
+~~~~~~~~~
+
+.. attributetable:: mipac.types.blocking.IBlocking
+
+.. autoclass:: mipac.types.blocking.IBlocking
+    :members:
+
+
+IClip
+~~~~~
+
+.. attributetable:: mipac.types.clip.IClip
+
+.. autoclass:: mipac.types.clip.IClip
     :members:
 Errors
 ------
@@ -4797,6 +4797,15 @@ NotExistRequiredData
 __OTHER
 -------
 
+Client
+~~~~~~
+
+.. attributetable:: mipac.client.Client
+
+.. autoclass:: mipac.client.Client
+    :members:
+
+
 MiFile
 ~~~~~~
 
@@ -4866,19 +4875,25 @@ Config
     :members:
 
 
-Client
-~~~~~~
+_infer_pagination_type
+~~~~~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.client.Client
+.. autofunction:: mipac.utils.pagination._infer_pagination_type
 
-.. autoclass:: mipac.client.Client
+
+_parse_date_to_timestamp_ms
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.pagination._parse_date_to_timestamp_ms
+
+
+Pagination
+~~~~~~~~~~
+
+.. attributetable:: mipac.utils.pagination.Pagination
+
+.. autoclass:: mipac.utils.pagination.Pagination
     :members:
-
-
-setup_logging
-~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.log.setup_logging
 
 
 IMiAuthPayload
@@ -4899,25 +4914,58 @@ MiAuth
     :members:
 
 
-_infer_pagination_type
-~~~~~~~~~~~~~~~~~~~~~~
+bool_to_string
+~~~~~~~~~~~~~~
 
-.. autofunction:: mipac.utils.pagination._infer_pagination_type
-
-
-_parse_date_to_timestamp_ms
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.pagination._parse_date_to_timestamp_ms
+.. autofunction:: mipac.utils.format.bool_to_string
 
 
-Pagination
-~~~~~~~~~~
+convert_dict_keys_to_camel
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: mipac.utils.pagination.Pagination
+.. autofunction:: mipac.utils.format.convert_dict_keys_to_camel
 
-.. autoclass:: mipac.utils.pagination.Pagination
-    :members:
+
+remove_dict_empty
+~~~~~~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.format.remove_dict_empty
+
+
+remove_dict_missing
+~~~~~~~~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.format.remove_dict_missing
+
+
+snake_to_camel
+~~~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.format.snake_to_camel
+
+
+str_to_datetime
+~~~~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.format.str_to_datetime
+
+
+upper_to_lower
+~~~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.format.upper_to_lower
+
+
+setup_logging
+~~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.log.setup_logging
+
+
+__annotate__
+~~~~~~~~~~~~
+
+.. autofunction:: mipac.utils.util.__annotate__
 
 
 check_char_length_least
@@ -4972,48 +5020,6 @@ Missing
 
 .. autoclass:: mipac.utils.util.Missing
     :members:
-
-
-bool_to_string
-~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.format.bool_to_string
-
-
-convert_dict_keys_to_camel
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.format.convert_dict_keys_to_camel
-
-
-remove_dict_empty
-~~~~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.format.remove_dict_empty
-
-
-remove_dict_missing
-~~~~~~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.format.remove_dict_missing
-
-
-snake_to_camel
-~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.format.snake_to_camel
-
-
-str_to_datetime
-~~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.format.str_to_datetime
-
-
-upper_to_lower
-~~~~~~~~~~~~~~
-
-.. autofunction:: mipac.utils.format.upper_to_lower
 
 
 cache
